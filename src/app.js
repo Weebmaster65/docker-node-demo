@@ -19,4 +19,6 @@ message:'Ruta saludo funciona correctamente 👋'
     })
 })
 
-app.listen(PORT,'0.0.0.0')
+app.listen(PORT,'0.0.0.0',()=>{
+    console.log(`Servidor funcionando en http://0.0.0.0:${PORT}`)
+})
